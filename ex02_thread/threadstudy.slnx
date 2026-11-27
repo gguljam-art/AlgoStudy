@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="threadstudy/threadstudy.vcxproj" Id="475cfddb-6979-4ddd-8ebb-b664ecd0ac39" />
+</Solution>

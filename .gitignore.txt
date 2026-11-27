@@ -1,0 +1,30 @@
+# Visual Studio 2022 빌드 및 캐시 폴더
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.tlog/
+*.dir/
+
+# 컴파일 및 실행 산출물
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+*.pch
+*.idb
+*.lastbuildstate
+
+# Visual Studio 사용자 개인 설정 파일
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 기타 에디터(Cursor, VS Code) 설정 폴더
+.vscode/
+.cursor/

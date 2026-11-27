@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="windStudy/windStudy.vcxproj" Id="5eeaee9d-6502-459d-bbb4-a606e7bdaeed" />
+</Solution>
