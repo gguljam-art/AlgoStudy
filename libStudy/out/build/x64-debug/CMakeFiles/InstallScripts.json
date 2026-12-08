@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/CppStudy/libStudy/out/build/x64-debug/cmake_install.cmake",
+		"C:/CppStudy/libStudy/out/build/x64-debug/libproject/cmake_install.cmake",
+		"C:/CppStudy/libStudy/out/build/x64-debug/App/cmake_install.cmake",
+		"C:/CppStudy/libStudy/out/build/x64-debug/dllproject/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

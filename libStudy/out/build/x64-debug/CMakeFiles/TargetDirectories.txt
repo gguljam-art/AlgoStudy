@@ -1,0 +1,11 @@
+C:/CppStudy/libStudy/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/libproject/CMakeFiles/libproject.dir
+C:/CppStudy/libStudy/out/build/x64-debug/libproject/CMakeFiles/edit_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/libproject/CMakeFiles/rebuild_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/App/CMakeFiles/App.dir
+C:/CppStudy/libStudy/out/build/x64-debug/App/CMakeFiles/edit_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/App/CMakeFiles/rebuild_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/dllproject/CMakeFiles/CruxDll.dir
+C:/CppStudy/libStudy/out/build/x64-debug/dllproject/CMakeFiles/edit_cache.dir
+C:/CppStudy/libStudy/out/build/x64-debug/dllproject/CMakeFiles/rebuild_cache.dir

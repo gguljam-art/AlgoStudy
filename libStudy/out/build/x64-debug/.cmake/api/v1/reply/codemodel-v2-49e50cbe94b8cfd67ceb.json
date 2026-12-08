@@ -1,0 +1,127 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "libproject",
+					"jsonFile" : "directory-libproject-Debug-3fcad73a6760c0cf9702.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "libproject",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "App",
+					"jsonFile" : "directory-App-Debug-5defcb2c70a11cfa11c6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "App",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "dllproject",
+					"jsonFile" : "directory-dllproject-Debug-58668fe3e95cfa41324c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "dllproject",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					"name" : "libStudy",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "App::@4cec9bfdf5c218c89c51",
+					"jsonFile" : "target-App-Debug-3aeaa087bc42cf61f15b.json",
+					"name" : "App",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "CruxDll::@0c3750ada99bb4981c5a",
+					"jsonFile" : "target-CruxDll-Debug-8e22d38632deadcb374a.json",
+					"name" : "CruxDll",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libproject::@bff2ef15cef450a02524",
+					"jsonFile" : "target-libproject-Debug-209bb78292a4b936954e.json",
+					"name" : "libproject",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/CppStudy/libStudy/out/build/x64-debug",
+		"source" : "C:/CppStudy/libStudy"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}
